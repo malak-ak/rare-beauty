@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"name": "rare beauty",
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "rare beauty",
+		"liveServer.settings.port": 5501
+	}
+}
